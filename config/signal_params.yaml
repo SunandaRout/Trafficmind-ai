@@ -1,0 +1,7 @@
+min_green_s: 15
+max_green_s: 45
+yellow_s: 3
+all_red_s: 2
+fairness_wait_s: 120
+priority_wait_weight: 0.25
+density_capacity_pcu: 60

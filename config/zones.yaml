@@ -1,0 +1,6 @@
+# Placeholder pixel regions: calibrate to your own camera footage.
+cameras:
+  NORTH: {source: "0", roi_polygon: [[80,120],[600,120],[630,700],[50,700]], stop_line: [[100,580],[620,580]]}
+  SOUTH: {source: "1", roi_polygon: [[80,120],[600,120],[630,700],[50,700]], stop_line: [[100,580],[620,580]]}
+  EAST:  {source: "2", roi_polygon: [[80,120],[600,120],[630,700],[50,700]], stop_line: [[100,580],[620,580]]}
+  WEST:  {source: "3", roi_polygon: [[80,120],[600,120],[630,700],[50,700]], stop_line: [[100,580],[620,580]]}
